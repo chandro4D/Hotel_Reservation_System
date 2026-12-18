@@ -21,10 +21,7 @@ connectDB();
 const allowedOrigins = (
   process.env.CLIENT_URLS ||
   process.env.CLIENT_URL ||
-  "http://localhost:5173",
-  "https://hotel-reservation-system-lac-omega.vercel.app",
-  "https://hotel-reservation-system-2jrtqm7p7.vercel.app",
-  "https://hotel-reservation-system-five.vercel.app"
+  "http://localhost:5173"
   
 )
   .split(",")
